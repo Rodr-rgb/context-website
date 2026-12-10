@@ -1,36 +1,36 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# CONTEXT website
 
-## Getting Started
+Next.js 16 + Tailwind CSS 4. CONTEXT is a matching platform: it connects creators with companies. It does not list jobs or handle payments.
 
-First, run the development server:
+Frontend only for now: forms, signup, login and profile work in the browser but nothing is saved yet.
 
-```bash
+## Run it
+
+Easiest: double-click **Start CONTEXT website.bat** in the PROJECT ZEEK folder. It opens http://localhost:3000 and keeps running while its window is open.
+
+Or from PowerShell:
+
+```powershell
+cd "C:\Users\murim\OneDrive\Desktop\PROJECT ZEEK\web"
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Then open http://localhost:3000
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Where things live
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+- `src/app/` – pages: home, creators, companies, about, contact, signup, login, profile
+- `src/components/` – header, footer, logo, cards, forms
+- `src/lib/data.ts` – what we match, how-it-works steps, niches, FAQs
+- `src/app/globals.css` – brand colours and fonts
+- `public/images/` – photos and the logo (`logo-mark.png` is a transparent version generated from `LOGO/Lobo.jpg`)
 
-## Learn More
+## Placeholders to replace before launch
 
-To learn more about Next.js, take a look at the following resources:
+- Photos in `public/images/` (several appear to be from Instagram/Pinterest; use owned or licensed images)
+- Phone, WhatsApp, email, office address and social links (`footer.tsx`, `contact/page.tsx`, `social-links.tsx`)
+- Founder name and quote (`src/app/page.tsx`)
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## Next step: backend
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Accounts (email + password), saved creator profiles, saved company enquiries, and an admin page for reviewing profiles and making matches.
